@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <clipPath id="ja"><rect width="256" height="256" rx="52"/></clipPath>
+    <linearGradient id="jb" x2="0" y2="1"><stop stop-color="#1d4e9e"/><stop offset=".75" stop-color="#58b4ea"/></linearGradient>
+    <linearGradient id="jc" x2="0" y2="1"><stop offset=".25" stop-color="#ffffff"/><stop offset="1" stop-color="#a9e0fa"/></linearGradient>
+  </defs>
+  <g clip-path="url(#ja)">
+    <rect width="256" height="256" fill="url(#jb)"/>
+    <circle cx="198" cy="62" r="24" fill="#ffc857"/>
+    <path d="M100 200 196 108 292 200Z" fill="#102748"/>
+    <path d="M-40 200 96 36 220 200Z" fill="#17345f"/>
+    <rect y="192" width="256" height="64" fill="#0b1c36"/>
+    <path d="M96 36 62 77C84 92 92 112 76 136 60 160 36 168 32 192V208H48V224H80V208H96V240H128V224H144V208H160V224H176V208H192V192C188 168 164 156 148 132 130 104 122 70 96 36Z" fill="url(#jc)"/>
+    <path d="M88 112C104 120 118 118 130 112M74 144C98 154 130 154 152 142M52 172C88 184 140 184 176 170" stroke="#6fc3ee" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M192 224H208V240H192ZM160 240H176V256H160ZM208 200H224V216H208ZM56 236H72V252H56Z" fill="#a9e0fa"/>
+  </g>
+</svg>

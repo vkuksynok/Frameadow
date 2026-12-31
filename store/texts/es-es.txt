@@ -1,0 +1,81 @@
+=== Product name ===
+Frameadow
+
+=== Short description ===
+Mira, organiza y edita tus fotos y vídeos en una aplicación rápida y tranquila. Zoom fluido, álbumes, filtros y reproducción de la mayoría de los formatos de vídeo. Sin anuncios ni cuentas: tus archivos se quedan en tu equipo.
+
+=== Description ===
+Frameadow es un visor de fotos y vídeos para Windows con un aspecto limpio y familiar. Haz doble clic en una imagen y llenará la ventana, nítida con cualquier zoom. La siguiente está a una tecla o a un giro de la rueda del ratón.
+
+VER
+• Zoom hacia el punto bajo el cursor, desplazamiento, pantalla completa y presentación
+• Imágenes GIF y WebP animadas
+• Haz clic en la imagen para ocultar las barras y ver solo la foto
+
+COLECCIÓN
+• Fotos y vídeos de las carpetas que elijas, agrupados por el mes en que se tomaron
+• Búsqueda por nombre, carpeta o fecha, tres tamaños de miniatura y una línea de tiempo para saltar rápido
+• Álbumes y favoritos que dejan tus archivos donde están
+
+EDITAR
+• Recorta, endereza, gira y voltea
+• 15 filtros, mejora automática, luz, color, claridad y viñeta
+• Quita manchas y ojos rojos, dibuja con bolígrafo, lápiz o pluma caligráfica
+• Deshaz cualquier paso y guarda una copia o sustituye el original
+
+VÍDEO
+• MP4, MKV, MOV, AVI, WebM, WMV y muchos otros formatos, sin instalar códecs
+• Velocidad de 0,25× a 2×, repetición, elección de pista de audio y subtítulos incrustados
+• Endereza en pantalla un vídeo grabado de lado sin modificar el archivo
+
+CUIDADO CON TUS ARCHIVOS
+• Lo que eliminas va a la Papelera de reciclaje. Donde no la hay, la aplicación pregunta antes
+• Girar una foto JPEG no reduce su calidad
+• Sin anuncios, sin cuentas y sin recopilación de datos
+
+CONVIENE SABER
+Las imágenes JPEG, PNG, GIF, BMP, TIFF, WebP, ICO, SVG y TGA se abren directamente. Los archivos HEIC, AVIF y RAW de cámara se abren cuando están instaladas las extensiones correspondientes de Microsoft Store. Los vídeos AV1 necesitan una tarjeta gráfica capaz de descodificarlos.
+
+La aplicación está disponible en español, inglés, alemán, francés, portugués de Brasil, ucraniano y japonés, con tema claro y oscuro.
+
+=== Product features ===
+Fotos y vídeos juntos en una colección, agrupados por meses
+Zoom nítido hacia el punto bajo el cursor
+Álbumes, favoritos y vista por carpetas
+Búsqueda por nombre, carpeta o fecha
+Recortar, enderezar, girar y voltear
+15 filtros de intensidad ajustable y mejora automática
+Luz, color, claridad y viñeta
+Eliminación de manchas y ojos rojos
+Dibujo con bolígrafo, lápiz o pluma caligráfica
+Reproducción integrada de MP4, MKV, MOV, AVI, WebM, WMV y más
+Velocidad de reproducción, pistas de audio y subtítulos incrustados
+Presentación con fotos y vídeos
+Cambio de tamaño, impresión, compartir, fondo de escritorio y pantalla de bloqueo
+Tema claro y oscuro, siete idiomas
+Sin anuncios, sin cuentas, sin recopilación de datos
+
+=== Search terms ===
+visor de fotos
+visor de imágenes
+editor de fotos
+reproductor de vídeo
+álbum de fotos
+presentación de fotos
+ver fotos
+
+=== Screenshot captions ===
+01-collection.png | Fotos y vídeos de las carpetas que elijas, agrupados por meses
+02-viewer.png | Solo la imagen: haz zoom hacia el punto bajo el cursor y pasa las fotos con la rueda del ratón
+03-filters.png | 15 filtros de intensidad ajustable y mejora automática
+04-crop.png | Recorta con cualquier proporción, endereza, gira y voltea
+05-video.png | Los vídeos se reproducen en la propia aplicación, con velocidad, pista de audio y subtítulos a elegir
+06-albums.png | Álbumes y favoritos, y tus archivos se quedan donde están
+07-draw.png | Dibuja y escribe sobre las imágenes con bolígrafo, lápiz o pluma caligráfica
+08-light.png | Un tema claro para quien lo prefiera
+
+=== Copyright and trademark info ===
+© 2026 Volodymyr Kuksynok
+
+=== Developed by ===
+Volodymyr Kuksynok

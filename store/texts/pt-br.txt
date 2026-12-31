@@ -1,0 +1,81 @@
+=== Product name ===
+Frameadow
+
+=== Short description ===
+Veja, organize e edite suas fotos e vídeos em um aplicativo rápido e tranquilo. Zoom suave, álbuns, filtros e reprodução da maioria dos formatos de vídeo. Sem anúncios nem conta: seus arquivos ficam no seu computador.
+
+=== Description ===
+O Frameadow é um visualizador de fotos e vídeos para Windows com aparência limpa e familiar. Clique duas vezes em uma imagem e ela preenche a janela, nítida em qualquer zoom. A próxima está a uma tecla ou a um giro da roda do mouse.
+
+VISUALIZAR
+• Zoom no ponto sob o cursor, arraste, tela inteira e apresentação de slides
+• Imagens GIF e WebP animadas
+• Clique na imagem para ocultar as barras e ver somente a foto
+
+COLEÇÃO
+• Fotos e vídeos das pastas que você escolher, agrupados pelo mês em que foram feitos
+• Pesquisa por nome, pasta ou data, três tamanhos de miniatura e uma linha do tempo para saltos rápidos
+• Álbuns e favoritos que deixam seus arquivos onde estão
+
+EDITAR
+• Corte, endireite, gire e inverta
+• 15 filtros, aprimoramento automático, luz, cor, clareza e vinheta
+• Remova manchas e olhos vermelhos, desenhe com caneta esferográfica, lápis ou caneta de caligrafia
+• Desfaça qualquer etapa e salve uma cópia ou substitua o original
+
+VÍDEO
+• MP4, MKV, MOV, AVI, WebM, WMV e muitos outros formatos, sem instalar codecs
+• Velocidade de 0,25× a 2×, repetição, escolha da faixa de áudio e das legendas incorporadas
+• Endireite na tela um vídeo gravado de lado sem alterar o arquivo
+
+CUIDADO COM SEUS ARQUIVOS
+• Arquivos excluídos vão para a Lixeira. Onde não há uma, o aplicativo pergunta antes
+• Girar uma foto JPEG não reduz a qualidade
+• Sem anúncios, sem conta e sem coleta de dados
+
+BOM SABER
+Imagens JPEG, PNG, GIF, BMP, TIFF, WebP, ICO, SVG e TGA abrem diretamente. Arquivos HEIC, AVIF e RAW de câmera abrem quando as extensões correspondentes da Microsoft Store estão instaladas. Vídeos AV1 precisam de uma placa de vídeo capaz de decodificá-los.
+
+O aplicativo está disponível em português do Brasil, inglês, alemão, espanhol, francês, ucraniano e japonês, com tema claro e escuro.
+
+=== Product features ===
+Fotos e vídeos juntos em uma coleção, agrupados por mês
+Zoom nítido no ponto sob o cursor
+Álbuns, favoritos e exibição por pastas
+Pesquisa por nome, pasta ou data
+Cortar, endireitar, girar e inverter
+15 filtros com intensidade ajustável e aprimoramento automático
+Luz, cor, clareza e vinheta
+Remoção de manchas e olhos vermelhos
+Desenho com caneta esferográfica, lápis ou caneta de caligrafia
+Reprodução integrada de MP4, MKV, MOV, AVI, WebM, WMV e mais
+Velocidade de reprodução, faixas de áudio e legendas incorporadas
+Apresentação de slides com fotos e vídeos
+Redimensionar, imprimir, compartilhar, tela de fundo e tela de bloqueio
+Tema claro e escuro, sete idiomas
+Sem anúncios, sem conta, sem coleta de dados
+
+=== Search terms ===
+visualizador de fotos
+visualizador de imagens
+editor de fotos
+reprodutor de vídeo
+álbum de fotos
+apresentação de slides
+ver fotos
+
+=== Screenshot captions ===
+01-collection.png | Fotos e vídeos das pastas que você escolher, agrupados por mês
+02-viewer.png | Só a imagem: dê zoom no ponto sob o cursor e navegue com a roda do mouse
+03-filters.png | 15 filtros com intensidade ajustável e aprimoramento automático
+04-crop.png | Corte em qualquer proporção, endireite, gire e inverta
+05-video.png | Os vídeos são reproduzidos no próprio aplicativo, com velocidade, faixa de áudio e legendas à sua escolha
+06-albums.png | Álbuns e favoritos, e seus arquivos continuam onde estão
+07-draw.png | Desenhe e escreva nas imagens com caneta esferográfica, lápis ou caneta de caligrafia
+08-light.png | Um tema claro para quem prefere assim
+
+=== Copyright and trademark info ===
+© 2026 Volodymyr Kuksynok
+
+=== Developed by ===
+Volodymyr Kuksynok

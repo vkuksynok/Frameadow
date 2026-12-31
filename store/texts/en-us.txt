@@ -1,0 +1,81 @@
+=== Product name ===
+Frameadow
+
+=== Short description ===
+View, organize and edit your photos and videos in one calm, fast app. Smooth zooming, albums, quick edits and built-in playback of most video formats. No ads, no account – your files stay on your computer.
+
+=== Description ===
+Frameadow is a photo and video viewer for Windows with a clean, familiar look. Double-click a picture and it fills the window, sharp at any zoom. The next one is a key press or a turn of the mouse wheel away.
+
+VIEW
+• Zoom to the point under the cursor, drag, go full screen or start a slideshow
+• Watch animated GIF and WebP pictures
+• Click the picture to hide the toolbars and see nothing but the photo
+
+COLLECTION
+• Photos and videos from the folders you choose, grouped by the month they were taken
+• Search by name, folder or date, three tile sizes and a timeline for quick jumps
+• Albums and favorites that leave your files where they are
+
+EDITING
+• Crop, straighten, rotate and flip
+• 15 filters, automatic enhancement, light, color, clarity and vignette
+• Remove spots and red eyes, draw with a pen, pencil or calligraphy pen
+• Undo any step, then save a copy or replace the original
+
+VIDEO
+• MP4, MKV, MOV, AVI, WebM, WMV and many other formats, with no codecs to install
+• Speed from 0.25× to 2×, repeat, a choice of audio tracks and embedded subtitles
+• Turn a sideways video upright on the screen without changing the file
+
+CAREFUL WITH YOUR FILES
+• Deleted files go to the Recycle Bin. Where there is none, the app asks first
+• Rotating a JPEG photo doesn't reduce its quality
+• No ads, no account and no data collection
+
+GOOD TO KNOW
+JPEG, PNG, GIF, BMP, TIFF, WebP, ICO, SVG and TGA pictures open right away. HEIC, AVIF and camera RAW files open once the matching extensions from the Microsoft Store are installed. AV1 videos need a graphics card that can decode them.
+
+The app speaks English, German, Spanish, French, Brazilian Portuguese, Ukrainian and Japanese, and has a light and a dark theme.
+
+=== Product features ===
+Photos and videos together in one collection, grouped by month
+Sharp zooming to the point under the cursor
+Albums, favorites and a view by folders
+Search by name, folder or date
+Crop, straighten, rotate and flip
+15 filters with adjustable intensity and automatic enhancement
+Light, color, clarity and vignette
+Spot and red eye removal
+Drawing with a pen, pencil or calligraphy pen
+Built-in playback of MP4, MKV, MOV, AVI, WebM, WMV and more
+Playback speed, audio tracks and embedded subtitles
+Slideshow with photos and videos
+Resizing, printing, sharing, desktop background and lock screen
+Light and dark theme, seven languages
+No ads, no account, no data collection
+
+=== Search terms ===
+photo viewer
+image viewer
+picture viewer
+photo editor
+video player
+photo album
+slideshow
+
+=== Screenshot captions ===
+01-collection.png | Photos and videos from the folders you choose, grouped by month
+02-viewer.png | Nothing but the picture: zoom to the point under the cursor and browse with the mouse wheel
+03-filters.png | 15 filters with adjustable intensity and automatic enhancement
+04-crop.png | Crop to any ratio, straighten, rotate and flip
+05-video.png | Videos play right in the app, with a choice of speed, audio track and subtitles
+06-albums.png | Albums and favorites, while your files stay where they are
+07-draw.png | Draw and write on pictures with a pen, pencil or calligraphy pen
+08-light.png | A light theme for those who prefer it
+
+=== Copyright and trademark info ===
+© 2026 Volodymyr Kuksynok
+
+=== Developed by ===
+Volodymyr Kuksynok

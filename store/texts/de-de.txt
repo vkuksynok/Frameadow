@@ -1,0 +1,81 @@
+=== Product name ===
+Frameadow
+
+=== Short description ===
+Fotos und Videos ansehen, ordnen und bearbeiten – in einer ruhigen, schnellen App. Stufenloser Zoom, Alben, Filter und Wiedergabe der meisten Videoformate. Keine Werbung, kein Konto: Ihre Dateien bleiben auf Ihrem Computer.
+
+=== Description ===
+Frameadow ist ein Foto- und Videobetrachter für Windows mit klarer, vertrauter Oberfläche. Ein Doppelklick auf ein Bild, und es füllt das Fenster, scharf in jeder Zoomstufe. Zum nächsten Bild genügt ein Tastendruck oder ein Dreh am Mausrad.
+
+ANSEHEN
+• Zoom auf den Punkt unter dem Mauszeiger, Verschieben, Vollbild und Diashow
+• Animierte GIF- und WebP-Bilder
+• Ein Klick auf das Bild blendet die Leisten aus, und nur das Foto bleibt
+
+SAMMLUNG
+• Fotos und Videos aus den Ordnern Ihrer Wahl, gruppiert nach Aufnahmemonat
+• Suche nach Name, Ordner oder Datum, drei Kachelgrößen und eine Zeitleiste für schnelle Sprünge
+• Alben und Favoriten, bei denen Ihre Dateien bleiben, wo sie sind
+
+BEARBEITEN
+• Zuschneiden, begradigen, drehen und spiegeln
+• 15 Filter, automatische Verbesserung, Licht, Farbe, Klarheit und Vignette
+• Flecken und rote Augen entfernen, mit Kugelschreiber, Bleistift oder Kalligrafiestift zeichnen
+• Jeden Schritt rückgängig machen, dann als Kopie speichern oder das Original ersetzen
+
+VIDEO
+• MP4, MKV, MOV, AVI, WebM, WMV und viele weitere Formate, ganz ohne Codecs zu installieren
+• Geschwindigkeit von 0,25× bis 2×, Wiederholung, wählbare Tonspuren und eingebettete Untertitel
+• Quer aufgenommene Videos auf dem Bildschirm drehen, ohne die Datei zu verändern
+
+SORGSAM MIT IHREN DATEIEN
+• Gelöschte Dateien landen im Papierkorb. Wo es keinen gibt, fragt die App vorher nach
+• JPEG-Fotos werden ohne Qualitätsverlust gedreht
+• Keine Werbung, kein Konto, keine Datensammlung
+
+GUT ZU WISSEN
+Bilder in JPEG, PNG, GIF, BMP, TIFF, WebP, ICO, SVG und TGA öffnen sich sofort. HEIC, AVIF und RAW-Dateien von Kameras öffnen sich, sobald die passenden Erweiterungen aus dem Microsoft Store installiert sind. AV1-Videos benötigen eine Grafikkarte, die sie decodieren kann.
+
+Die App gibt es auf Deutsch, Englisch, Spanisch, Französisch, brasilianischem Portugiesisch, Ukrainisch und Japanisch, mit hellem und dunklem Design.
+
+=== Product features ===
+Fotos und Videos gemeinsam in einer Sammlung, nach Monaten gruppiert
+Scharfer Zoom auf den Punkt unter dem Mauszeiger
+Alben, Favoriten und Ansicht nach Ordnern
+Suche nach Name, Ordner oder Datum
+Zuschneiden, begradigen, drehen und spiegeln
+15 Filter mit einstellbarer Intensität und automatische Verbesserung
+Licht, Farbe, Klarheit und Vignette
+Flecken und rote Augen entfernen
+Zeichnen mit Kugelschreiber, Bleistift oder Kalligrafiestift
+Integrierte Wiedergabe von MP4, MKV, MOV, AVI, WebM, WMV und mehr
+Wiedergabegeschwindigkeit, Tonspuren und eingebettete Untertitel
+Diashow mit Fotos und Videos
+Größe ändern, drucken, teilen, Desktophintergrund und Sperrbildschirm
+Helles und dunkles Design, sieben Sprachen
+Keine Werbung, kein Konto, keine Datensammlung
+
+=== Search terms ===
+Bildbetrachter
+Fotobetrachter
+Bildbearbeitung
+Fotos ansehen
+Videoplayer
+Fotoalbum
+Diashow
+
+=== Screenshot captions ===
+01-collection.png | Fotos und Videos aus den Ordnern Ihrer Wahl, nach Monaten gruppiert
+02-viewer.png | Nur das Bild: auf den Punkt unter dem Mauszeiger zoomen und mit dem Mausrad blättern
+03-filters.png | 15 Filter mit einstellbarer Intensität und automatische Verbesserung
+04-crop.png | In jedem Seitenverhältnis zuschneiden, begradigen, drehen und spiegeln
+05-video.png | Videos laufen direkt in der App, mit wählbarer Geschwindigkeit, Tonspur und Untertiteln
+06-albums.png | Alben und Favoriten – Ihre Dateien bleiben, wo sie sind
+07-draw.png | Mit Kugelschreiber, Bleistift oder Kalligrafiestift auf Bildern zeichnen und schreiben
+08-light.png | Das helle Design für alle, die es lieber mögen
+
+=== Copyright and trademark info ===
+© 2026 Volodymyr Kuksynok
+
+=== Developed by ===
+Volodymyr Kuksynok

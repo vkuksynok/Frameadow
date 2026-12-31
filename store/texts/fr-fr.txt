@@ -1,0 +1,81 @@
+=== Product name ===
+Frameadow
+
+=== Short description ===
+Affichez, classez et retouchez vos photos et vidéos dans une application rapide et sobre. Zoom fluide, albums, filtres et lecture de la plupart des formats vidéo. Sans publicité ni compte : vos fichiers restent sur votre ordinateur.
+
+=== Description ===
+Frameadow est une visionneuse de photos et de vidéos pour Windows, à l'interface claire et familière. Double-cliquez sur une image : elle remplit la fenêtre, nette à tous les niveaux de zoom. La suivante est à une touche ou à un tour de molette.
+
+AFFICHER
+• Zoom vers le point sous le curseur, déplacement, plein écran et diaporama
+• Images GIF et WebP animées
+• Cliquez sur l'image pour masquer les barres et ne voir que la photo
+
+COLLECTION
+• Les photos et vidéos des dossiers de votre choix, regroupées par mois de prise de vue
+• Recherche par nom, dossier ou date, trois tailles de vignettes et une frise chronologique pour aller vite
+• Des albums et des favoris qui laissent vos fichiers à leur place
+
+RETOUCHER
+• Rogner, redresser, faire pivoter et retourner
+• 15 filtres, amélioration automatique, lumière, couleur, clarté et vignette
+• Supprimer les taches et les yeux rouges, dessiner au stylo à bille, au crayon ou au stylo de calligraphie
+• Annuler chaque étape, puis enregistrer une copie ou remplacer l'original
+
+VIDÉO
+• MP4, MKV, MOV, AVI, WebM, WMV et bien d'autres formats, sans codec à installer
+• Vitesse de 0,25× à 2×, répétition, choix de la piste audio et des sous-titres intégrés
+• Redressez à l'écran une vidéo filmée de côté sans modifier le fichier
+
+ATTENTIVE À VOS FICHIERS
+• Les fichiers supprimés vont dans la Corbeille. S'il n'y en a pas, l'application demande d'abord
+• Faire pivoter une photo JPEG ne réduit pas sa qualité
+• Ni publicité, ni compte, ni collecte de données
+
+BON À SAVOIR
+Les images JPEG, PNG, GIF, BMP, TIFF, WebP, ICO, SVG et TGA s'ouvrent directement. Les fichiers HEIC, AVIF et RAW s'ouvrent une fois installées les extensions correspondantes du Microsoft Store. Les vidéos AV1 nécessitent une carte graphique capable de les décoder.
+
+L'application est disponible en français, anglais, allemand, espagnol, portugais du Brésil, ukrainien et japonais, avec un thème clair et un thème sombre.
+
+=== Product features ===
+Photos et vidéos réunies dans une collection, regroupées par mois
+Zoom net vers le point sous le curseur
+Albums, favoris et affichage par dossiers
+Recherche par nom, dossier ou date
+Rogner, redresser, faire pivoter et retourner
+15 filtres d'intensité réglable et amélioration automatique
+Lumière, couleur, clarté et vignette
+Suppression des taches et des yeux rouges
+Dessin au stylo à bille, au crayon ou au stylo de calligraphie
+Lecture intégrée des formats MP4, MKV, MOV, AVI, WebM, WMV et autres
+Vitesse de lecture, pistes audio et sous-titres intégrés
+Diaporama avec photos et vidéos
+Redimensionnement, impression, partage, arrière-plan du Bureau et écran de verrouillage
+Thème clair et thème sombre, sept langues
+Ni publicité, ni compte, ni collecte de données
+
+=== Search terms ===
+visionneuse photo
+visionneuse images
+retouche photo
+lecteur vidéo
+album photo
+diaporama
+afficher photos
+
+=== Screenshot captions ===
+01-collection.png | Les photos et vidéos des dossiers de votre choix, regroupées par mois
+02-viewer.png | Rien que l'image : zoomez vers le point sous le curseur et parcourez vos photos à la molette
+03-filters.png | 15 filtres d'intensité réglable et amélioration automatique
+04-crop.png | Rognez à tous les formats, redressez, faites pivoter et retournez
+05-video.png | Les vidéos se lisent dans l'application, avec choix de la vitesse, de la piste audio et des sous-titres
+06-albums.png | Des albums et des favoris, et vos fichiers restent à leur place
+07-draw.png | Dessinez et écrivez sur vos images au stylo à bille, au crayon ou au stylo de calligraphie
+08-light.png | Un thème clair pour ceux qui le préfèrent
+
+=== Copyright and trademark info ===
+© 2026 Volodymyr Kuksynok
+
+=== Developed by ===
+Volodymyr Kuksynok

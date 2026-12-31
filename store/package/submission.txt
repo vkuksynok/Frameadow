@@ -1,0 +1,17 @@
+Texts for the submission in Partner Center that are not part of the Store listing. They are read by Microsoft only.
+
+
+WHY THE APP NEEDS runFullTrust (Submission options, Restricted capabilities)
+
+Frameadow is a classic Win32 desktop application written in C++ with Qt, packaged as MSIX. It needs runFullTrust because it runs as a full-trust desktop process: it shows and edits the user's photos and videos in the folders the user chooses, prints them through the Windows print system, sets the desktop background and shares files through the Windows share window. It never asks for administrator rights, installs no services or drivers and changes no system settings except the background and lock screen picture, and those only on the user's command.
+
+
+NOTES FOR CERTIFICATION
+
+No account or sign-in is needed. The app has no ads, no purchases and no telemetry.
+
+On the first start the app shows the photos and videos of the user's Pictures folder. If that folder is empty, please copy a few photos into it, or open a file from File Explorer with "Open with" > Frameadow. Other folders can be added in Settings.
+
+The app connects to the Internet only through the link "Show on map" in the file information of a photo that contains GPS coordinates: it opens openstreetmap.org in the default browser.
+
+Video playback uses FFmpeg libraries that are part of the package. The licence texts are in Settings > Open-source licenses.

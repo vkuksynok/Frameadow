@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Package for the Microsoft Store. "build.cmd msix" fills in @VERSION@ and makes store\Frameadow_<version>_x64.msix. -->
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+         xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+         xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+         IgnorableNamespaces="uap rescap">
+
+  <!-- Name and Publisher have to be those of Partner Center: Product management, View app identity details.
+       Publisher is the same for all apps of the author. Name is what Partner Center usually makes of the reserved
+       name "Frameadow"; compare it before the first upload. -->
+  <Identity Name="26719VolodymyrKuksynok.Frameadow" Publisher="CN=FACE6B99-850B-4AE9-A673-4B3971589CC9"
+            Version="@VERSION@" ProcessorArchitecture="x64" />
+
+  <Properties>
+    <DisplayName>Frameadow</DisplayName>
+    <PublisherDisplayName>Volodymyr Kuksynok</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <!-- Windows 10 1809 is the oldest version that Qt 6 supports. -->
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-US" />
+    <Resource Language="uk-UA" />
+    <Resource Language="de-DE" />
+    <Resource Language="es-ES" />
+    <Resource Language="fr-FR" />
+    <Resource Language="pt-BR" />
+    <Resource Language="ja-JP" />
+  </Resources>
+
+  <Applications>
+    <Application Id="Frameadow" Executable="Frameadow.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="Frameadow" Description="ms-resource:AppDescription" BackgroundColor="#0d5f63"
+                          Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png">
+        <uap:DefaultTile ShortName="Frameadow" Square71x71Logo="Assets\Square71x71Logo.png"
+                         Wide310x150Logo="Assets\Wide310x150Logo.png" Square310x310Logo="Assets\Square310x310Logo.png">
+          <uap:ShowNameOnTiles>
+            <uap:ShowOn Tile="square150x150Logo" />
+            <uap:ShowOn Tile="wide310x150Logo" />
+            <uap:ShowOn Tile="square310x310Logo" />
+          </uap:ShowNameOnTiles>
+        </uap:DefaultTile>
+        <uap:SplashScreen Image="Assets\SplashScreen.png" BackgroundColor="#0d5f63" />
+      </uap:VisualElements>
+      <Extensions>
+        <!-- The test packageDeclaresTheFormats compares both lists with src/core/Formats.cpp. -->
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="picture">
+            <uap:DisplayName>ms-resource:FileTypePicture</uap:DisplayName>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.bmp</uap:FileType>
+              <uap:FileType>.dib</uap:FileType>
+              <uap:FileType>.gif</uap:FileType>
+              <uap:FileType>.ico</uap:FileType>
+              <uap:FileType>.icns</uap:FileType>
+              <uap:FileType>.jpg</uap:FileType>
+              <uap:FileType>.jpeg</uap:FileType>
+              <uap:FileType>.jpe</uap:FileType>
+              <uap:FileType>.jfif</uap:FileType>
+              <uap:FileType>.png</uap:FileType>
+              <uap:FileType>.tif</uap:FileType>
+              <uap:FileType>.tiff</uap:FileType>
+              <uap:FileType>.webp</uap:FileType>
+              <uap:FileType>.svg</uap:FileType>
+              <uap:FileType>.svgz</uap:FileType>
+              <uap:FileType>.tga</uap:FileType>
+              <uap:FileType>.wbmp</uap:FileType>
+              <uap:FileType>.jxr</uap:FileType>
+              <uap:FileType>.wdp</uap:FileType>
+              <uap:FileType>.dds</uap:FileType>
+              <uap:FileType>.heic</uap:FileType>
+              <uap:FileType>.heics</uap:FileType>
+              <uap:FileType>.heif</uap:FileType>
+              <uap:FileType>.heifs</uap:FileType>
+              <uap:FileType>.hif</uap:FileType>
+              <uap:FileType>.avif</uap:FileType>
+              <uap:FileType>.avifs</uap:FileType>
+              <uap:FileType>.avci</uap:FileType>
+              <uap:FileType>.avcs</uap:FileType>
+              <uap:FileType>.dng</uap:FileType>
+              <uap:FileType>.raw</uap:FileType>
+              <uap:FileType>.3fr</uap:FileType>
+              <uap:FileType>.ari</uap:FileType>
+              <uap:FileType>.arw</uap:FileType>
+              <uap:FileType>.bay</uap:FileType>
+              <uap:FileType>.cap</uap:FileType>
+              <uap:FileType>.cr2</uap:FileType>
+              <uap:FileType>.cr3</uap:FileType>
+              <uap:FileType>.crw</uap:FileType>
+              <uap:FileType>.dcr</uap:FileType>
+              <uap:FileType>.dcs</uap:FileType>
+              <uap:FileType>.drf</uap:FileType>
+              <uap:FileType>.eip</uap:FileType>
+              <uap:FileType>.erf</uap:FileType>
+              <uap:FileType>.fff</uap:FileType>
+              <uap:FileType>.iiq</uap:FileType>
+              <uap:FileType>.k25</uap:FileType>
+              <uap:FileType>.kdc</uap:FileType>
+              <uap:FileType>.mef</uap:FileType>
+              <uap:FileType>.mos</uap:FileType>
+              <uap:FileType>.mrw</uap:FileType>
+              <uap:FileType>.nef</uap:FileType>
+              <uap:FileType>.nrw</uap:FileType>
+              <uap:FileType>.orf</uap:FileType>
+              <uap:FileType>.ori</uap:FileType>
+              <uap:FileType>.pef</uap:FileType>
+              <uap:FileType>.ptx</uap:FileType>
+              <uap:FileType>.pxn</uap:FileType>
+              <uap:FileType>.raf</uap:FileType>
+              <uap:FileType>.rw2</uap:FileType>
+              <uap:FileType>.rwl</uap:FileType>
+              <uap:FileType>.sr2</uap:FileType>
+              <uap:FileType>.srf</uap:FileType>
+              <uap:FileType>.srw</uap:FileType>
+              <uap:FileType>.x3f</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="video">
+            <uap:DisplayName>ms-resource:FileTypeVideo</uap:DisplayName>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.3g2</uap:FileType>
+              <uap:FileType>.3gp</uap:FileType>
+              <uap:FileType>.3gp2</uap:FileType>
+              <uap:FileType>.3gpp</uap:FileType>
+              <uap:FileType>.amv</uap:FileType>
+              <uap:FileType>.asf</uap:FileType>
+              <uap:FileType>.avi</uap:FileType>
+              <uap:FileType>.bik</uap:FileType>
+              <uap:FileType>.divx</uap:FileType>
+              <uap:FileType>.dv</uap:FileType>
+              <uap:FileType>.f4v</uap:FileType>
+              <uap:FileType>.flv</uap:FileType>
+              <uap:FileType>.gvi</uap:FileType>
+              <uap:FileType>.gxf</uap:FileType>
+              <uap:FileType>.ivf</uap:FileType>
+              <uap:FileType>.m1v</uap:FileType>
+              <uap:FileType>.m2t</uap:FileType>
+              <uap:FileType>.m2ts</uap:FileType>
+              <uap:FileType>.m2v</uap:FileType>
+              <uap:FileType>.m4v</uap:FileType>
+              <uap:FileType>.mkv</uap:FileType>
+              <uap:FileType>.mov</uap:FileType>
+              <uap:FileType>.mp2v</uap:FileType>
+              <uap:FileType>.mp4</uap:FileType>
+              <uap:FileType>.mp4v</uap:FileType>
+              <uap:FileType>.mpe</uap:FileType>
+              <uap:FileType>.mpeg</uap:FileType>
+              <uap:FileType>.mpeg1</uap:FileType>
+              <uap:FileType>.mpeg2</uap:FileType>
+              <uap:FileType>.mpeg4</uap:FileType>
+              <uap:FileType>.mpg</uap:FileType>
+              <uap:FileType>.mpv2</uap:FileType>
+              <uap:FileType>.mts</uap:FileType>
+              <uap:FileType>.mtv</uap:FileType>
+              <uap:FileType>.mxf</uap:FileType>
+              <uap:FileType>.nsv</uap:FileType>
+              <uap:FileType>.nuv</uap:FileType>
+              <uap:FileType>.ogm</uap:FileType>
+              <uap:FileType>.ogv</uap:FileType>
+              <uap:FileType>.ogx</uap:FileType>
+              <uap:FileType>.qt</uap:FileType>
+              <uap:FileType>.rm</uap:FileType>
+              <uap:FileType>.rmvb</uap:FileType>
+              <uap:FileType>.thp</uap:FileType>
+              <uap:FileType>.tod</uap:FileType>
+              <uap:FileType>.tp</uap:FileType>
+              <uap:FileType>.trp</uap:FileType>
+              <uap:FileType>.ts</uap:FileType>
+              <uap:FileType>.tts</uap:FileType>
+              <uap:FileType>.vob</uap:FileType>
+              <uap:FileType>.vro</uap:FileType>
+              <uap:FileType>.webm</uap:FileType>
+              <uap:FileType>.wm</uap:FileType>
+              <uap:FileType>.wmv</uap:FileType>
+              <uap:FileType>.wtv</uap:FileType>
+              <uap:FileType>.xesc</uap:FileType>
+              <uap:FileType>.y4m</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>
